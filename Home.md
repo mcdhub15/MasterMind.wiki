@@ -7,6 +7,10 @@ MasterMind
 Let's start with decomposition, scribbles and share thoughts on what needs to be done:
 ![MasterMind - visual](https://upload.wikimedia.org/wikipedia/commons/2/2d/Mastermind.jpg)
 
+Here is the initial computer science problem that initiated this learning process:
+https://drive.google.com/file/d/1BaaWXsQ4fC0QoNtB1e38Cbv8mFF52Ulh/view?usp=sharing
+
+
 
 
 
