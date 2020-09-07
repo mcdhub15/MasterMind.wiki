@@ -10,6 +10,25 @@ Let's start with decomposition, scribbles and share thoughts on what needs to be
 Here is the initial computer science problem that initiated this learning process:
 https://drive.google.com/file/d/1BaaWXsQ4fC0QoNtB1e38Cbv8mFF52Ulh/view?usp=sharing
 
+Initial output with working Peg object:
+4  9
+Number of pegs:4
+Number of colours:9
+tracing:9
+tracing:9
+tracing:9
+tracing:9
+index:0
+Peg location:0   Peg colour:7
+index:1
+Peg location:1   Peg colour:6
+index:2
+Peg location:2   Peg colour:8
+index:3
+Peg location:3   Peg colour:9
+
+Visualizing a Board with Peg objects.   Using an array of objects or Board with Peg objects.   Next, I need to write code to allow the user to break the code set by MasterMindGame and MasterMind objects.   The user will type is colour values for each Peg and see if peg colour sequence has matching colours and or matching peg location and colours.
+
 
 
 
