@@ -13,6 +13,7 @@ https://drive.google.com/file/d/1BaaWXsQ4fC0QoNtB1e38Cbv8mFF52Ulh/view?usp=shari
 Initial output with working Peg object:
 
 4  9
+
 Number of pegs:4
 Number of colours:9
 
@@ -20,8 +21,8 @@ tracing:9
 tracing:9
 tracing:9
 tracing:9
-index:0
 
+index:0
 Peg location:0   Peg colour:7
 index:1
 Peg location:1   Peg colour:6
